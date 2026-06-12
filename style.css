@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=La+Belle+Aurore&family=Love+Light&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("./ChatGPT\ Image\ 12\ de\ jun.\ de\ 2026\,\ 08_39_05.png");
+    margin: auto;
+    min-height: 100vh;
+    background-size: cover;     
+    background-position: center; 
+    background-repeat: no-repeat;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+header{
+    width: 100%;
+    height: 10%;
+    max-height: 100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    padding: 20px 50px;
+}
+#logo{
+    height: 10vh;
+}
+#text1{
+      font-family: "Love Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
+main{
+   flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+    padding: 30px;
+    margin: auto;
+}
+#esquerda{
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    flex-direction: column;
+  font-family: "La Belle Aurore", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(243, 96, 120);
+    font-size: clamp(1rem, 2vw, 2rem);
+}
+#text2{
+       padding: 20px;
+}
+#text2:hover{
+    animation: textoPossuido 0.15s infinite;
+    color: hotpink;
+}
+
+@keyframes textoPossuido{
+    0%{
+        transform: rotate(0deg) scale(1);
+    }
+
+    25%{
+        transform: rotate(90deg) scale(1.2);
+    }
+
+    50%{
+        transform: rotate(180deg) scale(0.8);
+    }
+
+    75%{
+        transform: rotate(270deg) scale(1.4);
+    }
+
+    100%{
+        transform: rotate(360deg) scale(1);
+    }
+}
+#direita{
+    width: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+}
+#flexa{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 500px;
+
+    animation:
+        demonio 0.4s infinite,
+        arcoirisBugado 2s infinite linear;
+}
+
+@keyframes demonio{
+    0%{
+        transform: scale(1) rotate(0deg);
+    }
+
+    20%{
+        transform: scale(1.3,0.7)
+                   rotate(-20deg)
+                   translate(-20px,10px);
+    }
+
+    40%{
+        transform: scale(0.7,1.4)
+                   rotate(15deg)
+                   translate(15px,-15px);
+    }
+
+    60%{
+        transform: scale(1.4,0.8)
+                   rotate(-30deg)
+                   translate(30px,-20px);
+    }
+
+    80%{
+        transform: scale(0.8,1.2)
+                   rotate(25deg)
+                   translate(-30px,20px);
+    }
+
+    100%{
+        transform: scale(1) rotate(360deg);
+    }
+}
+
+@keyframes arcoirisBugado{
+    0%{
+        filter:
+        hue-rotate(0deg)
+        drop-shadow(0 0 20px red);
+    }
+
+    25%{
+        filter:
+        hue-rotate(90deg)
+        drop-shadow(0 0 30px blue);
+    }
+
+    50%{
+        filter:
+        hue-rotate(180deg)
+        drop-shadow(0 0 40px lime);
+    }
+
+    75%{
+        filter:
+        hue-rotate(270deg)
+        drop-shadow(0 0 30px purple);
+    }
+
+    100%{
+        filter:
+        hue-rotate(360deg)
+        drop-shadow(0 0 20px red);
+    }
+}
+
+@media (max-width: 768px) {
+    header{
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+    }
+    main {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    #esquerda{
+        align-items: center;
+    }
+    #flexa{
+        max-width: 250px;
+    }
+    #text1{
+        font-size: 2rem;
+    }
+
+    #text2{
+        font-size: 1.2rem;
+    }
+}
